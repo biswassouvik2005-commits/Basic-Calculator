@@ -32,4 +32,3 @@ int main() {
             printf("Invalid operator!\n");
     }
 }
-
