@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main() {
     char op;
     double num1, num2, result;
@@ -33,3 +32,4 @@ int main() {
             printf("Invalid operator!\n");
     }
 }
+
