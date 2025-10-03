@@ -1,17 +1,35 @@
-#include<stdio.h>
-int main()
-{
-    printf("Basic Calculator\n");
-    float a,b,add,sub,multi,div;
-    printf("Enter the value of a and b:\n");
-    scanf("%f%f",&a,&b);
-    add=a+b;
-    sub=a-b;
-    multi=a*b;
-    div=a/b;
-    printf("Addition=%f\n", add);
-    printf("Substraction=%f\n", sub);
-    printf("Multiplication=%f\n", multi);
-    printf("Division=%f\n", div);
-}
+#include <stdio.h>
 
+int main() {
+    char op;
+    double num1, num2, result;
+    printf("Enter an operator (+, -, *, /): ");
+    scanf(" %c", &op); 
+    printf("Enter two numbers: ");
+    scanf("%lf %lf", &num1, &num2);
+    switch (op) {
+        case '+':
+            result = num1 + num2;
+            printf("Result: %.2lf\n", result);
+            break;
+        case '-':
+            result = num1 - num2;
+            printf("Result: %.2lf\n", result);
+            break;
+        case '*':
+            result = num1 * num2;
+            printf("Result: %.2lf\n", result);
+            break;
+        case '/':
+            if (num2 != 0)
+                result = num1 / num2;
+            else {
+                printf("Error! Division by zero.\n");
+                return 1;
+            }
+            printf("Result: %.2lf\n", result);
+            break;
+        default:
+            printf("Invalid operator!\n");
+    }
+}
